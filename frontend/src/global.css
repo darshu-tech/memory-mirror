@@ -1,0 +1,32 @@
+/* Dark mode for react-calendar */
+
+body.dark .react-calendar {
+    background: #1F2937;
+    color: white;
+    border: none;
+}
+
+body.dark .react-calendar__tile {
+    color: white;
+}
+
+body.dark .react-calendar__navigation button {
+    color: white;
+}
+
+body.dark .react-calendar__tile:enabled:hover {
+    background: #374151;
+}
+
+body.dark .react-calendar__tile--active {
+    background: #4F46E5;
+    color: white;
+}
+
+body.dark .react-calendar__month-view__weekdays {
+    color: #D1D5DB;
+}
+
+body.dark .react-calendar__month-view__days__day--neighboringMonth {
+    color: #6B7280;
+}
